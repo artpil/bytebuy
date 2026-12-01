@@ -1,0 +1,213 @@
+{
+    "id": "3d-printing-filament-pla-petg-and-abs",
+    "slug": "3d-printing-filament-pla-petg-and-abs-2026",
+    "title": "3D Printing Filament: PLA, PETG and ABS",
+    "metaDescription": "PLA, PETG or ABS? What each 3D printing filament is good for, and six catalog options from Creality and Mecpow, with cost per kilogram from $10.76 to $24.99.",
+    "template": "guide",
+    "date": "2026-11-28",
+    "updatedAt": "2026-11-28",
+    "author": "ByteBuy Team",
+    "readingTime": 5,
+    "featuredImage": "https://img.gkbcdn.com/s3/p/2024-03-15/creality-hyper-series-1-75mm-pla-3d-printing-filament-1kg-brown-b82716-1710480789089.jpg",
+    "categories": [
+        "3D Printing",
+        "Buying Guide"
+    ],
+    "tags": [
+        "3D printing filament",
+        "PLA",
+        "PLA+",
+        "PETG",
+        "ABS",
+        "Creality",
+        "Mecpow"
+    ],
+    "sections": [
+        {
+            "type": "intro",
+            "content": "Filament is the one 3D printing cost you pay again and again, and the choice of material decides what your prints can do. This guide explains the three common types, PLA, PETG and ABS, in plain terms and then compares six catalog spools from Creality and Mecpow. The cheapest per kilogram is Mecpow PETG at $10.76 and the most expensive is Creality Hyper-PLA at $24.99, though the spool sizes differ, so compare cost per kilogram rather than spool price.",
+            "image": "https://img.gkbcdn.com/s3/p/2024-03-15/creality-hyper-series-1-75mm-pla-3d-printing-filament-1kg-brown-b82716-1710480789089.jpg"
+        },
+        {
+            "type": "specs",
+            "title": "The Three Materials in Plain Terms",
+            "items": [
+                {
+                    "label": "PLA / PLA+",
+                    "value": "The easiest to print and the default for beginners. Good for models, prototypes and decoration. PLA+ is a modified version that is usually tougher, as the name suggests."
+                },
+                {
+                    "label": "PETG",
+                    "value": "A step up in toughness and heat tolerance, used for functional parts. Prints a little slower and can string."
+                },
+                {
+                    "label": "ABS",
+                    "value": "Strong and heat tolerant, but it warps and gives off fumes, so it needs an enclosure and ventilation."
+                }
+            ]
+        },
+        {
+            "type": "specs",
+            "title": "Six Spools Compared",
+            "items": [
+                {
+                    "label": "Creality Hyper-PLA 1 kg ($24.99)",
+                    "value": "$24.99 per kg, listed in brown"
+                },
+                {
+                    "label": "Creality Ender-PLA Pro (PLA+), rainbow ($24.27)",
+                    "value": "PLA+; the listing does not state the spool weight, so check the product page"
+                },
+                {
+                    "label": "Mecpow High Speed PLA+ 7 kg ($77.24)",
+                    "value": "About $11.03 per kg, several colors"
+                },
+                {
+                    "label": "Mecpow High-Speed PETG 4 kg ($43.03)",
+                    "value": "About $10.76 per kg, several colors"
+                },
+                {
+                    "label": "Creality CR-ABS 1 kg ($19.99)",
+                    "value": "$19.99 per kg, yellow"
+                },
+                {
+                    "label": "Creality Hyper-ABS 4 kg ($60.70)",
+                    "value": "About $15.18 per kg, white"
+                }
+            ]
+        },
+        {
+            "type": "pros-cons",
+            "pros": [
+                "The Mecpow PETG and PLA+ spools are the cheapest per kilogram, at about $10.76 and $11.03, for bulk printing",
+                "Creality Hyper-PLA at 1 kg is a low-commitment way to try a brand",
+                "The Creality ABS options are the only ones here for heat-resistant parts, from $19.99 for 1 kg",
+                "The Hyper-ABS 4 kg spool brings the ABS cost down to about $15.18 per kg",
+                "A single listing for the Mecpow filaments covers several colors"
+            ],
+            "cons": [
+                "The 4 kg and 7 kg Mecpow spools are a big commitment, and filament absorbs moisture, so a dryer and sealed storage matter (our upgrade guide covers dryers)",
+                "ABS needs an enclosure and ventilation, and not every printer can run it safely",
+                "The Ender-PLA Pro listing gives no weight, so its price cannot be compared directly",
+                "A multi-color listing shows one price, so check that the color you want is available at that price",
+                "The 'was' prices on these listings are the seller's reference figures, not proof of a real discount"
+            ]
+        },
+        {
+            "type": "products-section",
+            "title": "PLA, PETG and ABS Filament",
+            "storeId": null,
+            "storeLabel": null,
+            "products": [
+                {
+                    "id": "geekbuying-523484",
+                    "title": "Creality Hyper-PLA Filament 1kg - Brown",
+                    "price": 24.99,
+                    "oldPrice": 29.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2024-03-15/creality-hyper-series-1-75mm-pla-3d-printing-filament-1kg-brown-b82716-1710480789089.jpg",
+                    "description": "Creality Hyper-PLA filament, 1 kg spool, listed in brown.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Creality",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FCreality-Hyper-Series-1-75mm-PLA-3D-Printing-Filament-1kg-Brown-523484.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-521563",
+                    "title": "Creality Ender-PLA Pro (PLA+) Filament - Rainbow",
+                    "price": 24.27,
+                    "oldPrice": 24.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2023-09-29/creality-ender-pla--1-75mm-3d-printing-filament-rainbow-f8cca8-1695980762658.jpg",
+                    "description": "Creality Ender-PLA Pro (PLA+) filament, listed in rainbow.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Creality",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FCreality-Ender-PLA-1-75mm-3D-Printing-Filament-Rainbow-521563.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-529626",
+                    "title": "7kg Mecpow High Speed PLA+ Filament - Red/ Blue/ Skin Color/ Green/ Yellow/ Orange/ Pink",
+                    "price": 77.24,
+                    "oldPrice": 210,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-07-16/mecpow-high-speed-pla-3d-printer-filament-852c34-1752634583674.jpg",
+                    "description": "Mecpow High Speed PLA+ filament, 7 kg, offered in several colors.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Mecpow",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2F7kg-Mecpow-High-Speed-PLA-Plus-Filament-529626.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-530334",
+                    "title": "4kg Mecpow High-Speed PETG Transparent Filament - Black/Pink/Light Blue/Light Pink",
+                    "price": 43.03,
+                    "oldPrice": 99.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2026-01-16/4kg-mecpow-high-speed-petg-transparent-4bef59-1768551197080.jpg",
+                    "description": "Mecpow High-Speed PETG filament, 4 kg, offered in several colors.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Mecpow",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2F4kg-Mecpow-High-Speed-PETG-Transparent-530334.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-518608",
+                    "title": "Creality CR-ABS Filament 1kg - Yellow",
+                    "price": 19.99,
+                    "oldPrice": 29.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2022-12-08/Creality-CR-1-75mm-ABS-3D-Printing-Filament-1KG-Yellow-518608-0.jpg",
+                    "description": "Creality CR-ABS filament, 1 kg spool, listed in yellow.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Creality",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FCreality-CR-1-75mm-ABS-3D-Printing-Filament-1KG-Yellow-518608.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-524425",
+                    "title": "4kg Creality Hyper-ABS Filament - White",
+                    "price": 60.7,
+                    "oldPrice": 84.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2024-05-08/creality-hyper-abs-3d-printing-filament-4kg-white-54f8b2-1715135507694.jpg",
+                    "description": "Creality Hyper-ABS filament, 4 kg, listed in white.",
+                    "category": "Consumer Electronics",
+                    "vendor": "Creality",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2F4kg-Creality-Hyper-ABS-3D-Printing-Filament-White-524425.html",
+                    "source": "geekbuying"
+                }
+            ]
+        },
+        {
+            "type": "faq",
+            "title": "Frequently Asked Questions",
+            "items": [
+                {
+                    "question": "Which filament should a beginner use?",
+                    "answer": "PLA. It is the easiest to print and works on almost every printer. PLA+ is a good step up if you want tougher parts."
+                },
+                {
+                    "question": "When do I need PETG instead of PLA?",
+                    "answer": "When the part will be handled, stressed or exposed to more heat, such as holders, brackets or outdoor items. PETG is tougher and more heat tolerant than PLA."
+                },
+                {
+                    "question": "Can I print ABS on any printer?",
+                    "answer": "Not safely. ABS warps and releases fumes, so it works best in an enclosed printer in a ventilated room. Check your printer's recommendations first."
+                },
+                {
+                    "question": "Is a 4 kg or 7 kg spool a good idea?",
+                    "answer": "Only if you print a lot. It lowers the cost per kilogram, but filament absorbs moisture over time, so store it sealed and dry."
+                },
+                {
+                    "question": "Does the brand of filament matter?",
+                    "answer": "Quality varies between brands and batches, and tolerance affects reliability. Stay with the filament your printer's maker recommends if you want the fewest surprises."
+                }
+            ]
+        },
+        {
+            "type": "conclusion",
+            "content": "Start with PLA or PLA+, move to PETG for tougher functional parts and use ABS only if you have an enclosure and ventilation. Compare cost per kilogram, buy big spools only if you print often and keep the filament dry."
+        }
+    ]
+}
