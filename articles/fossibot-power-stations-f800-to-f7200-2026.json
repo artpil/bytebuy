@@ -1,0 +1,200 @@
+{
+    "id": "fossibot-power-stations-f800-to-f7200",
+    "slug": "fossibot-power-stations-f800-to-f7200-2026",
+    "title": "FOSSiBOT Power Stations: F800 to F7200",
+    "metaDescription": "FOSSiBOT's power station range compared: F800 (512Wh), F1800 (1024Wh), F2400 kit with solar panel, F3600 Pro (3840Wh), the FB3840 expansion battery and the F7200 bundle, with cost per Wh.",
+    "template": "guide",
+    "date": "2026-12-03",
+    "updatedAt": "2026-12-03",
+    "author": "ByteBuy Team",
+    "readingTime": 6,
+    "featuredImage": "https://img.gkbcdn.com/s3/p/2024-06-17/fossibot-f3600-pro-portable-power-station-b927bd-1718604786808.jpg",
+    "categories": [
+        "Outdoor & Power",
+        "Buying Guide"
+    ],
+    "tags": [
+        "FOSSiBOT",
+        "portable power station",
+        "LiFePO4",
+        "F800",
+        "F1800",
+        "F2400",
+        "F3600 Pro",
+        "F7200"
+    ],
+    "sections": [
+        {
+            "type": "intro",
+            "content": "FOSSiBOT names its power stations by output wattage, so the range is easy to read: F800, F1800, F2400, F3600 Pro and F7200. Two numbers matter when you choose: capacity in watt-hours (how long it runs) and AC output in watts (what it can run at once). All the models here use LiFePO4 batteries. Prices run from $299 to $3,420.15, and the cost per watt-hour falls sharply as capacity grows, from about $0.58 for the F800 to about $0.34 for the FB3840 expansion battery.",
+            "image": "https://img.gkbcdn.com/s3/p/2024-06-17/fossibot-f3600-pro-portable-power-station-b927bd-1718604786808.jpg"
+        },
+        {
+            "type": "specs",
+            "title": "The Range at a Glance",
+            "items": [
+                {
+                    "label": "F800 ($299)",
+                    "value": "512Wh LiFePO4, 800W AC, 200W max solar input, 8 outlets, about $0.58 per Wh"
+                },
+                {
+                    "label": "F1800 ($495.53)",
+                    "value": "1024Wh LiFePO4, 1800W AC, 1200W AC and 500W solar charging, app control, UPS, about $0.48 per Wh"
+                },
+                {
+                    "label": "F2400 Kit with SP200 Panel ($1,025.27)",
+                    "value": "2048Wh LiFePO4, 2400W (4600W peak) with a 200W foldable solar panel, about $0.50 per Wh including the panel"
+                },
+                {
+                    "label": "F3600 Pro ($1,532.94)",
+                    "value": "3840Wh, expandable to 11520Wh, 3600W AC, 2000W max solar, 13 output ports, about $0.40 per Wh"
+                },
+                {
+                    "label": "FB3840 Expansion Battery ($1,323.25)",
+                    "value": "3840Wh LiFePO4 pack for the F3600 Pro, about $0.34 per Wh"
+                },
+                {
+                    "label": "F7200 + 800W Micro-Inverter ($3,420.15)",
+                    "value": "Bundle with a micro-inverter; the listing gives no capacity figure, so check the product page"
+                }
+            ]
+        },
+        {
+            "type": "pros-cons",
+            "pros": [
+                "The F800 at $299 is the cheapest entry and still lists 8 outlets and solar input",
+                "The F1800 lists 1800W AC with fast AC and solar charging, plus app control and a UPS function, for $495.53",
+                "The F2400 kit includes a 200W foldable solar panel, so it is ready to charge outdoors",
+                "The F3600 Pro offers 3840Wh, a path up to 11520Wh with expansion, and 2000W of solar charging",
+                "The FB3840 expansion battery is the cheapest storage per watt-hour of the six, at about $0.34 per Wh"
+            ],
+            "cons": [
+                "The F800's 512Wh runs a typical 100W device for around five hours at best, so it suits short outages and trips, not whole-house backup",
+                "The F7200 listing gives no capacity, so it cannot be compared per watt-hour from the title alone",
+                "Cost per Wh is a rough guide: the F2400 kit price includes a solar panel, and extras differ between listings",
+                "The FB3840 only works with the F3600 Pro, so it is not a standalone purchase",
+                "Large units are heavy and expensive, so check weight and your actual power needs before you buy"
+            ]
+        },
+        {
+            "type": "products-section",
+            "title": "FOSSiBOT Power Stations",
+            "storeId": null,
+            "storeLabel": null,
+            "products": [
+                {
+                    "id": "geekbuying-522359",
+                    "title": "FOSSiBOT F800 Portable Power Station, 512Wh LiFePO4 Solar Generator, 800W AC Output, 200W Max Solar Input, 8 Outlets, LED Light - Black",
+                    "price": 299,
+                    "oldPrice": 359,
+                    "image": "https://img.gkbcdn.com/s3/p/2023-10-09/FOSSiBOT-F800-Portable-Power-Station-Black-522359-0.jpg",
+                    "description": "FOSSiBOT F800 portable power station with a 512Wh LiFePO4 battery, 800W AC output, 200W maximum solar input and 8 outlets.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-F800-Portable-Power-Station-Black-522359.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-531195",
+                    "title": "FOSSiBOT F1800 Portable Power Station, 1024Wh LiFePO4, 1800W AC Output, Ultra-Fast 1200W AC & 500W Solar Charging, Multi-Port USB/Type-C/Car Output, App-Controlled, Quiet <10ms UPS",
+                    "price": 495.53,
+                    "oldPrice": 699.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2026-03-16/FOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195-0.jpg",
+                    "description": "FOSSiBOT F1800 portable power station with a 1024Wh LiFePO4 battery, 1800W AC output, 1200W AC and 500W solar charging, app control and UPS function.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-F1800-1024Wh-1800W-Portable-Power-Station-531195.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-519050",
+                    "title": "FOSSiBOT F2400 Portable Power Station Kit + FOSSiBOT SP200 18V 200W Foldable Solar Panel, 2048Wh/640000mAh LiFePO4 Battery, 2400W(4600W Peak) Solar Generator, 3xAC RV Car USB Type-C QC3.0 PD DC5521 Pure Sine Wave Full Outlets, 1.5 Hours Fast Charging",
+                    "price": 1025.27,
+                    "oldPrice": 1980.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-01-23/fossibot-f2400-portable-power-station---sp200-solar-panel-eu-plug-6a934c-1737601662736.jpeg",
+                    "description": "FOSSiBOT F2400 portable power station kit with an SP200 200W foldable solar panel, a 2048Wh LiFePO4 battery and 2400W (4600W peak) output.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-F2400-Portable-Power-Station-SP200-Solar-Panel-519050.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-524672",
+                    "title": "FOSSiBOT F3600 Pro Portable Power Station, 3840Wh LiFePO4 Battery, Max. 11520Wh Expansion, 3600W High AC Output, 2000W Max Solar Charge, 1.5h Full Charge, PD 100W, 13 Output Ports, LED Flashlight, UPS, APP Control",
+                    "price": 1532.94,
+                    "oldPrice": 2699.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2024-06-17/fossibot-f3600-pro-portable-power-station-b927bd-1718604786808.jpg",
+                    "description": "FOSSiBOT F3600 Pro portable power station with a 3840Wh LiFePO4 battery, expandable to 11520Wh, 3600W AC output, 2000W maximum solar charging and 13 output ports.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-F3600-Pro-Portable-Power-Station-524672.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-524673",
+                    "title": "FOSSiBOT FB3840 Expansion Battery, 3840Wh LiFePO4 Battery Pack for F3600 Pro",
+                    "price": 1323.25,
+                    "oldPrice": 2399.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2024-08-05/fossibot-fb3840-3840wh-expansion-battery-for-f3600-pro-723e63-1722826551804.jpg",
+                    "description": "FOSSiBOT FB3840 expansion battery, 3840Wh LiFePO4, for the F3600 Pro.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-FB3840-3840Wh-Expansion-Battery-for-F3600-Pro-524673.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-530857",
+                    "title": "FOSSiBOT F7200 Portable Power Station + 800W Micro-inverter",
+                    "price": 3420.15,
+                    "oldPrice": 3999.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-12-23/fossibot-f7200-7200w-5222-4-wh-portable-power-station-97214f-1766452862092.jpg",
+                    "description": "FOSSiBOT F7200 portable power station bundled with an 800W micro-inverter.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-F7200-Portable-Power-Station-with-800W-Micro-Inverter-530857.html",
+                    "source": "geekbuying"
+                }
+            ]
+        },
+        {
+            "type": "faq",
+            "title": "Frequently Asked Questions",
+            "items": [
+                {
+                    "question": "How do I choose between capacity and output?",
+                    "answer": "Capacity (Wh) is how long it runs, output (W) is what it can run at once. A 1800W unit can run a kettle but only for a short time if the battery is 512Wh. Add up the watts of the devices you want to run together, then multiply by the hours to get the Wh you need."
+                },
+                {
+                    "question": "What does LiFePO4 mean for me?",
+                    "answer": "It is a battery chemistry generally known for a long cycle life and good safety compared with older lithium types. The listings state LiFePO4 for every model here."
+                },
+                {
+                    "question": "Which one is best for camping?",
+                    "answer": "The F800 or F1800, depending on whether you want to run small devices or something larger such as a cooler or a small heater. The F2400 kit makes sense if you want solar included."
+                },
+                {
+                    "question": "Is the F3600 Pro good for home backup?",
+                    "answer": "It lists 3600W AC output, UPS function and expansion up to 11520Wh, which makes it the most suitable here for backup, but check that your essential loads fit within its output and runtime."
+                },
+                {
+                    "question": "Does the F7200 come with a battery?",
+                    "answer": "The listing calls it a power station plus an 800W micro-inverter. It gives no capacity figure, so confirm the battery size on the product page before you decide."
+                },
+                {
+                    "question": "Where do solar accessories fit?",
+                    "answer": "A separate guide covers panels, cables and inverters for portable power."
+                }
+            ]
+        },
+        {
+            "type": "conclusion",
+            "content": "Start with your load: add up the watts, estimate the hours, and pick the capacity from that. The F800 suits short outages, the F1800 gives real AC output, the F2400 kit includes solar, and the F3600 Pro with the FB3840 is the cost-efficient way to a big system. Confirm the F7200's specifications before you pay."
+        }
+    ]
+}
