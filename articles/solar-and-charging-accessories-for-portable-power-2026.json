@@ -1,0 +1,177 @@
+{
+    "id": "solar-and-charging-accessories-for-portable-power",
+    "slug": "solar-and-charging-accessories-for-portable-power-2026",
+    "title": "Solar and Charging Accessories for Portable Power",
+    "metaDescription": "Five accessories that extend a portable power station: FOSSiBOT's SP200 Pro bifacial solar panel, MC4 to XT90 cable, FAC580 alternator charger, 800W micro-inverter and a SHMAG 12V 100Ah LiFePO4 battery.",
+    "template": "guide",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "author": "ByteBuy Team",
+    "readingTime": 5,
+    "featuredImage": "https://img.gkbcdn.com/s3/p/2026-08-26/FOSSiBOT-SP200-Pro-Bifacial-Portable-Solar-Panel-531838-0.jpg",
+    "categories": [
+        "Outdoor & Power",
+        "Buying Guide"
+    ],
+    "tags": [
+        "solar panel",
+        "FOSSiBOT",
+        "alternator charger",
+        "micro-inverter",
+        "LiFePO4 battery",
+        "portable power station"
+    ],
+    "sections": [
+        {
+            "type": "intro",
+            "content": "A power station is only as useful as your ability to recharge it. This guide covers five accessories that do that job in different ways: a solar panel, a solar cable, an alternator charger that charges from a vehicle, a micro-inverter for a grid-connected setup and a standalone 12V battery. Prices run from $44.13 to $252.73. As with most power accessories, compatibility is the main risk, because connectors and models differ, so match each part to your exact station before buying.",
+            "image": "https://img.gkbcdn.com/s3/p/2026-08-26/FOSSiBOT-SP200-Pro-Bifacial-Portable-Solar-Panel-531838-0.jpg"
+        },
+        {
+            "type": "specs",
+            "title": "Five Accessories",
+            "items": [
+                {
+                    "label": "FOSSiBOT SP200 Pro Bifacial Solar Panel ($252.73)",
+                    "value": "200W, 25% conversion efficiency, 10-15% rear-side power gain, IP67 waterproof, foldable, MC4 to XT60 cable, series and parallel connection"
+                },
+                {
+                    "label": "MC4 to XT90 Solar Cable, 5 m ($44.13)",
+                    "value": "Cable for the F2400, F3600 and F3600 Pro"
+                },
+                {
+                    "label": "FAC580 Alternator Charger, 580W ($219.62)",
+                    "value": "Charges a FOSSiBOT power station from a vehicle's alternator"
+                },
+                {
+                    "label": "800W Micro-Inverter for F7200 ($142.37)",
+                    "value": "97% efficiency, dual-channel MPPT, 60V max DC, plug-and-play, IP67 waterproof"
+                },
+                {
+                    "label": "SHMAG 12V 100Ah LiFePO4 Battery ($189)",
+                    "value": "BMS, 4000+ deep cycles, for home and RV use, no Bluetooth"
+                }
+            ]
+        },
+        {
+            "type": "pros-cons",
+            "pros": [
+                "The SP200 Pro lists a 10-15% rear-side power gain, so a bifacial panel can collect extra light reflected onto its back",
+                "The panel is IP67 waterproof and foldable, which suits outdoor use and storage",
+                "The FAC580 lists 580W of charging from a vehicle, a way to recharge while driving without sun",
+                "The micro-inverter lists 97% efficiency and IP67 waterproofing, and is plug-and-play",
+                "The SHMAG battery lists 4000+ deep cycles with a BMS, a long-life 12V option for RV or home systems"
+            ],
+            "cons": [
+                "The panel ships with an MC4 to XT60 cable, while the separate cable listed here is MC4 to XT90 for the F2400 and F3600 family, so check which connector your station uses",
+                "The micro-inverter is named for the F7200 only, and the FAC580 for FOSSiBOT stations in general, so do not assume they fit other brands",
+                "The SHMAG battery is a separate 12V battery with no Bluetooth, and nothing in the listing says it connects to a FOSSiBOT station",
+                "A 200W panel recharges a large station slowly, so size the solar input to your battery capacity",
+                "Panel efficiency and rear-side gain are manufacturer figures, and real output depends on sun angle and weather"
+            ]
+        },
+        {
+            "type": "products-section",
+            "title": "Solar and Charging Accessories",
+            "storeId": null,
+            "storeLabel": null,
+            "products": [
+                {
+                    "id": "geekbuying-531838",
+                    "title": "FOSSiBOT SP200 Pro Bifacial Portable Solar Panel, 200W Power, 25% Solar Conversion Efficiency, 10–15% Rear-Side Power Gain, IP67 Waterproof, Foldable Design, MC4 to XT60 Cable, Series & Parallel Connection",
+                    "price": 252.73,
+                    "oldPrice": 289.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2026-08-26/FOSSiBOT-SP200-Pro-Bifacial-Portable-Solar-Panel-531838-0.jpg",
+                    "description": "FOSSiBOT SP200 Pro bifacial portable solar panel, 200W, 25% conversion efficiency, 10-15% rear-side power gain, IP67 waterproof, foldable, with an MC4 to XT60 cable and series and parallel connection.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-SP200-Pro-Bifacial-Portable-Solar-Panel-531838.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-529183",
+                    "title": "FOSSiBOT MC4 to XT90 Solar Charging Cable 5m for F2400 F3600 F3600 Pro",
+                    "price": 44.13,
+                    "oldPrice": 59.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-06-11/FOSSiBOT-MC4-to-XT90-Solar-Charging-Cable-5m-for-F2400-F3600-F3600-Pro-529183-0.jpg",
+                    "description": "FOSSiBOT 5 m MC4 to XT90 solar charging cable for the F2400, F3600 and F3600 Pro.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-MC4-to-XT90-Solar-Charging-Cable-5m-for-F2400-F3600-F3600-Pro-529183.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-529869",
+                    "title": "FOSSiBOT FAC580 580W Alternator Charger for FOSSiBOT Power Station, Black",
+                    "price": 219.62,
+                    "oldPrice": 299.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-08-08/FOSSiBOT-FAC580-580W-Alternator-Charger-for-Power-Station-Black-529869-0.jpg",
+                    "description": "FOSSiBOT FAC580 580W alternator charger for FOSSiBOT power stations.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-FAC580-580W-Alternator-Charger-for-Power-Station-Black-529869.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-530853",
+                    "title": "FOSSiBOT 800W Micro-inverter for F7200, 97% High Efficiency, Dual-Channel MPPT, 60V Max DC, Plug-and-Play, IP67 Waterproof",
+                    "price": 142.37,
+                    "oldPrice": 159.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-12-22/FOSSiBOT-800W-MicroInverter-for-F7200-Power-Station-530853-0.jpg",
+                    "description": "FOSSiBOT 800W micro-inverter for the F7200, 97% efficiency, dual-channel MPPT, 60V maximum DC, plug-and-play and IP67 waterproof.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "FOSSiBOT",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FFOSSiBOT-800W-Micro-Inverter-for-F7200-Power-Station-530853.html",
+                    "source": "geekbuying"
+                },
+                {
+                    "id": "geekbuying-527586",
+                    "title": "SHMAG 12V 100Ah LiFePO4 Lithium Battery, BMS 4000+Deep Cycles for Home RV, Non-Bluetooth",
+                    "price": 189,
+                    "oldPrice": 249.99,
+                    "image": "https://img.gkbcdn.com/s3/p/2025-02-10/SHMAG-12V-100Ah-LiFePO4-Lithium-Battery-Non-Bluetooth-527586-0.jpg",
+                    "description": "SHMAG 12V 100Ah LiFePO4 lithium battery with BMS and 4000+ deep cycles, for home and RV use, without Bluetooth.",
+                    "category": "Outdoor Generators & Portable Power",
+                    "vendor": "Other",
+                    "currency": "USD",
+                    "affiliateLink": "https://bywiola.com/g/78tuvzaw8k46ff34476c0267b86f6e/?f_id=15502&ulp=https%3A%2F%2Fwww.geekbuying.com%2Fitem%2FSHMAG-12V-100Ah-LiFePO4-Lithium-Battery-Non-Bluetooth-527586.html",
+                    "source": "geekbuying"
+                }
+            ]
+        },
+        {
+            "type": "faq",
+            "title": "Frequently Asked Questions",
+            "items": [
+                {
+                    "question": "How long will a 200W panel take to charge a power station?",
+                    "answer": "As a rough guide, divide the battery's watt-hours by the panel's real output. A 200W panel rarely delivers 200W, so a 1000Wh station takes well over five hours of good sun. Our power station guide lists the capacities."
+                },
+                {
+                    "question": "What is a bifacial panel?",
+                    "answer": "A panel that can collect light on both sides. The listing states a 10-15% rear-side power gain, which depends on what is reflected onto the back."
+                },
+                {
+                    "question": "Which cable do I need?",
+                    "answer": "It depends on your station's solar input connector. The MC4 to XT90 cable listed here is for the F2400, F3600 and F3600 Pro. The SP200 Pro comes with an MC4 to XT60 cable. Check your station's manual."
+                },
+                {
+                    "question": "What does an alternator charger do?",
+                    "answer": "It lets you charge the station from a vehicle's alternator while the engine runs, which is useful in an RV or van. The FAC580 is listed for FOSSiBOT power stations."
+                },
+                {
+                    "question": "Is a 12V 100Ah battery the same as a power station?",
+                    "answer": "No. It stores about 1,200Wh nominally (12V times 100Ah) but has no AC output on its own. It needs an inverter and charge controller, so it suits custom RV or off-grid builds."
+                }
+            ]
+        },
+        {
+            "type": "conclusion",
+            "content": "Match the accessory to your station: a panel and the right cable for sun, the FAC580 for vehicle charging, the micro-inverter only with the F7200 and a standalone battery for custom builds. Confirm the connector type on every part before you order."
+        }
+    ]
+}
